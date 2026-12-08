@@ -1,6 +1,6 @@
 ---
 name: Ahmed Alshembari
-image: images/ahmad-image.png
+image: images/aa-foto.jpg
 role: ra
 
 links:
